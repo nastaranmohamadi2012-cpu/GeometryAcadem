@@ -1,0 +1,370 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>آکادمی هوشمند هندسه | نهم</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;font-family:Tahoma,Arial,sans-serif;
+ background:#080e20;color:#f1f5ff;line-height:2
+}
+header{
+ padding:35px 18px;text-align:center;
+ background:linear-gradient(135deg,#102c53,#251c50,#10182e);
+ border-bottom:2px solid #55d9e9
+}
+header h1{color:#70e8f4;font-size:27px}
+header p{color:#c8d8f5}
+nav{
+ display:flex;flex-wrap:wrap;justify-content:center;
+ gap:8px;padding:13px;background:#101a31;
+ position:sticky;top:0;z-index:5
+}
+nav button{
+ background:#1b3152;color:white;border:1px solid #426080;
+ border-radius:9px;padding:9px 13px;font-size:13px
+}
+nav button:hover{background:#087e91}
+main{max-width:950px;margin:auto;padding:16px}
+section{
+ display:none;background:#111d35;margin:18px 0;
+ padding:20px;border-radius:17px;border:1px solid #294466
+}
+section.active{display:block}
+h2{color:#70e8f4;border-bottom:1px solid #34516e;padding-bottom:8px}
+h3{color:#ffd58b}
+p,li{font-size:14px}
+.card{
+ background:#192b49;border:1px solid #355477;
+ padding:14px;border-radius:12px;margin:12px 0
+}
+.formula{
+ direction:ltr;text-align:center;color:#ffe19b;
+ font-size:19px;padding:10px;background:#0b1528;border-radius:9px
+}
+button,.action{
+ cursor:pointer;background:#087f91;color:white;
+ border:0;padding:10px 16px;border-radius:9px;
+ font-family:inherit;margin:4px
+}
+input{
+ background:#0b1528;color:white;border:1px solid #56718e;
+ padding:10px;border-radius:8px;width:100%;margin:5px 0
+}
+.answer{display:none;color:#9cf2bd;background:#102e2a;padding:12px;border-radius:10px}
+footer{text-align:center;padding:25px;color:#f5d28b}
+small{color:#aabbd6}
+</style>
+</head>
+<body>
+
+<header>
+ <h1>آکادمی هوشمند هندسه نهم</h1>
+ <p>از یادگیری مفاهیم تا تسلط بر اثبات‌های هندسی</p>
+ <div>📐 آموزش | 🔺 اثبات | 🧠 تمرین | 🏆 آزمون</div>
+</header>
+
+<nav>
+ <button onclick="show('home')">خانه</button>
+ <button onclick="show('lessons')">درسنامه</button>
+ <button onclick="show('proofs')">اثبات‌ها</button>
+ <button onclick="show('triangle')">آزمایشگاه مثلث</button>
+ <button onclick="show('practice')">نمونه سؤال</button>
+ <button onclick="show('exam')">آزمون</button>
+</nav>
+
+<main>
+
+<section id="home" class="active">
+<h2>به آکادمی هندسه خوش آمدی!</h2>
+<div class="card">
+<h3>هدف این آکادمی چیست؟</h3>
+<p>در این محیط یاد می‌گیری چگونه شکل‌های هندسی را تحلیل کنی، فرض و حکم را تشخیص بدهی، از قضیه‌ها استفاده کنی و اثبات‌های دقیق بنویسی.</p>
+</div>
+<h3>مسیر یادگیری</h3>
+<ol>
+<li>شناخت مفاهیم و تعریف‌ها</li>
+<li>یادگیری هم‌نهشتی مثلث‌ها</li>
+<li>آشنایی با قضیه‌های مهم مثلث</li>
+<li>تمرین نوشتن اثبات مرحله‌به‌مرحله</li>
+<li>شرکت در آزمون و بررسی نتیجه</li>
+</ol>
+<div class="card">
+<h3>آخرین نمره آزمون</h3>
+<p id="lastScore">هنوز آزمونی ثبت نشده است.</p>
+</div>
+</section>
+
+<section id="lessons">
+<h2>درسنامه هندسه نهم</h2>
+
+<div class="card">
+<h3>۱. مفهوم اثبات هندسی</h3>
+<p>اثبات یعنی نشان دهیم یک حکم با استفاده از اطلاعات مسئله، تعریف‌ها و قضیه‌های معتبر درست است.</p>
+<p><b>فرض:</b> اطلاعاتی که در مسئله داده شده‌اند.</p>
+<p><b>حکم:</b> چیزی که باید درستی آن را نشان دهیم.</p>
+</div>
+
+<div class="card">
+<h3>۲. اجزای یک اثبات</h3>
+<ol>
+<li>رسم شکل مناسب و نام‌گذاری نقاط</li>
+<li>نوشتن فرض و حکم</li>
+<li>انتخاب قضیه یا تعریف مناسب</li>
+<li>نوشتن استدلال در چند مرحله</li>
+<li>رسیدن به نتیجه و بیان حکم</li>
+</ol>
+</div>
+
+<div class="card">
+<h3>۳. زاویه‌های مثلث</h3>
+<p>مجموع زاویه‌های داخلی هر مثلث برابر ۱۸۰ درجه است.</p>
+<div class="formula">A + B + C = 180°</div>
+<p>زاویه خارجی مثلث برابر مجموع دو زاویه داخلی غیرمجاور آن است.</p>
+</div>
+
+<div class="card">
+<h3>۴. مثلث متساوی‌الساقین</h3>
+<p>مثلثی که دو ضلع آن برابر باشند، متساوی‌الساقین نام دارد. زاویه‌های مقابل به ضلع‌های برابر نیز با یکدیگر برابرند.</p>
+<div class="formula">AB = AC ⟹ ∠B = ∠C</div>
+</div>
+
+<div class="card">
+<h3>۵. مثلث متساوی‌الاضلاع</h3>
+<p>در مثلث متساوی‌الاضلاع، سه ضلع برابرند و هر زاویه داخلی ۶۰ درجه است.</p>
+<div class="formula">A = B = C = 60°</div>
+</div>
+
+<div class="card">
+<h3>۶. هم‌نهشتی مثلث‌ها</h3>
+<p>دو مثلث هم‌نهشت، هم‌اندازه و هم‌شکل‌اند؛ یعنی ضلع‌ها و زاویه‌های متناظر آن‌ها برابرند.</p>
+<ul>
+<li>ضلع، ضلع، ضلع (ض‌ض‌ض)</li>
+<li>ضلع، زاویه، ضلع (ض‌ز‌ض)</li>
+<li>زاویه، ضلع، زاویه (ز‌ض‌ز)</li>
+<li>در مثلث قائم‌الزاویه: وتر و یک ضلع (حالت مخصوص)</li>
+</ul>
+</div>
+
+<div class="card">
+<h3>۷. تشابه مثلث‌ها</h3>
+<p>دو مثلث متشابه، زاویه‌های متناظر برابر و ضلع‌های متناظر متناسب دارند.</p>
+<div class="formula">AB / DE = AC / DF = BC / EF</div>
+</div>
+
+<div class="card">
+<h3>۸. قضیه فیثاغورس</h3>
+<p>در مثلث قائم‌الزاویه، مربع وتر برابر مجموع مربع‌های دو ضلع دیگر است.</p>
+<div class="formula">c² = a² + b²</div>
+<p>وتر، ضلع مقابل زاویه ۹۰ درجه است.</p>
+</div>
+
+<div class="card">
+<h3>۹. عمودمنصف</h3>
+<p>عمودمنصف پاره‌خط، خطی است که از وسط پاره‌خط می‌گذرد و بر آن عمود است. هر نقطه روی عمودمنصف از دو سر پاره‌خط فاصله برابر دارد.</p>
+</div>
+
+<div class="card">
+<h3>۱۰. میانه و ارتفاع مثلث</h3>
+<p><b>میانه:</b> پاره‌خطی که یک رأس را به وسط ضلع مقابل وصل می‌کند.</p>
+<p><b>ارتفاع:</b> پاره‌خطی عمود از یک رأس بر خط شامل ضلع مقابل.</p>
+</div>
+</section>
+
+<section id="proofs">
+<h2>کتابخانه اثبات‌های هندسی</h2>
+
+<div class="card">
+<h3>اثبات اول: زاویه‌های قاعده مثلث متساوی‌الساقین برابرند.</h3>
+<p><b>فرض:</b> در مثلث ABC داریم AB = AC.</p>
+<p><b>حکم:</b> زاویه B = زاویه C.</p>
+<p><b>اثبات:</b> از رأس A نیمساز زاویه A را رسم می‌کنیم و محل برخورد آن با BC را D می‌نامیم.</p>
+<p>در دو مثلث ABD و ACD:</p>
+<ol>
+<li>AB = AC (فرض)</li>
+<li>AD = AD (ضلع مشترک)</li>
+<li>زاویه BAD = زاویه DAC (تعریف نیمساز)</li>
+</ol>
+<p>پس دو مثلث به حالت ضلع، زاویه، ضلع هم‌نهشت‌اند.</p>
+<p>بنابراین زاویه ABD = زاویه ACD و حکم ثابت شد.</p>
+</div>
+
+<div class="card">
+<h3>اثبات دوم: میانه وارد بر قاعده مثلث متساوی‌الساقین بر قاعده عمود است.</h3>
+<p><b>فرض:</b> AB = AC و D وسط BC است.</p>
+<p><b>حکم:</b> AD ⟂ BC.</p>
+<p><b>اثبات:</b> دو مثلث ABD و ACD را در نظر می‌گیریم:</p>
+<ol>
+<li>AB = AC (فرض)</li>
+<li>BD = DC (چون D وسط BC است)</li>
+<li>AD = AD (ضلع مشترک)</li>
+</ol>
+<p>دو مثلث به حالت سه ضلع هم‌نهشت‌اند. بنابراین زاویه ADB و ADC برابرند. این دو زاویه مجاور و مکمل‌اند؛ پس هرکدام ۹۰ درجه است. در نتیجه AD بر BC عمود است.</p>
+</div>
+
+<div class="card">
+<h3>اثبات سوم: مجموع زاویه‌های داخلی مثلث ۱۸۰ درجه است.</h3>
+<p><b>فرض:</b> مثلث ABC داریم.</p>
+<p><b>حکم:</b> A + B + C = 180°.</p>
+<p><b>اثبات:</b> از رأس A خطی موازی BC رسم می‌کنیم. به دلیل موازی بودن، زاویه‌های متناوب داخلی ایجادشده با زاویه‌های B و C برابرند. این سه زاویه روی یک خط راست قرار دارند و مجموعشان ۱۸۰ درجه است. پس مجموع زاویه‌های مثلث نیز ۱۸۰ درجه است.</p>
+</div>
+
+<div class="card">
+<h3>اثبات چهارم: نقاط روی عمودمنصف از دو سر پاره‌خط فاصله برابر دارند.</h3>
+<p><b>فرض:</b> خط عمودمنصف BC از نقطه D می‌گذرد و P روی این خط است.</p>
+<p><b>حکم:</b> PB = PC.</p>
+<p><b>اثبات:</b> اگر M وسط BC باشد، داریم BM = MC و PM ضلع مشترک است. همچنین زاویه PMB و PMC هر دو ۹۰ درجه‌اند. پس مثلث PMB و PMC به حالت ضلع، زاویه، ضلع هم‌نهشت‌اند. بنابراین PB = PC.</p>
+</div>
+
+<div class="card">
+<h3>اثبات پنجم: قضیه فیثاغورس با کمک تشابه</h3>
+<p><b>فرض:</b> مثلث ABC در A قائم‌الزاویه است و ارتفاع AH بر وتر BC رسم شده است.</p>
+<p><b>حکم:</b> AB² + AC² = BC².</p>
+<p><b>اثبات:</b> از تشابه مثلث ABC و ABH داریم:</p>
+<div class="formula">AB² = BH × BC</div>
+<p>همچنین از تشابه مثلث ABC و AHC داریم:</p>
+<div class="formula">AC² = HC × BC</div>
+<p>با جمع دو رابطه:</p>
+<div class="formula">AB² + AC² = BC(BH + HC)</div>
+<p>چون BH + HC = BC، نتیجه می‌شود:</p>
+<div class="formula">AB² + AC² = BC²</div>
+</div>
+</section>
+
+<section id="triangle">
+<h2>آزمایشگاه زاویه‌های مثلث</h2>
+<p>مقدار دو زاویه را تغییر بده تا زاویه سوم محاسبه شود.</p>
+<div class="card">
+<label>زاویه B:</label>
+<input id="angleB" type="number" value="60" min="1" max="178" oninput="triangle()">
+<label>زاویه C:</label>
+<input id="angleC" type="number" value="60" min="1" max="178" oninput="triangle()">
+<h3 id="angleA">زاویه A: ۶۰ درجه</h3>
+<div id="triangleResult"></div>
+<svg viewBox="0 0 320 210" width="100%" id="triangleSvg">
+<polygon id="triShape" points="160,15 35,180 285,180" fill="#174c78" stroke="#72e8f4" stroke-width="3"/>
+<text x="160" y="12" fill="white" text-anchor="middle">A</text>
+<text x="25" y="198" fill="white">B</text>
+<text x="290" y="198" fill="white">C</text>
+</svg>
+</div>
+</section>
+
+<section id="practice">
+<h2>نمونه سؤال‌های تشریحی</h2>
+<div class="card">
+<p><b>سؤال ۱:</b> در مثلثی دو زاویه ۵۰ و ۶۰ درجه‌اند. زاویه سوم چقدر است؟</p>
+<button onclick="toggle('p1')">نمایش پاسخ</button>
+<div class="answer" id="p1">۱۸۰ - ۵۰ - ۶۰ = ۷۰ درجه</div>
+</div>
+<div class="card">
+<p><b>سؤال ۲:</b> اگر دو زاویه قاعده مثلث متساوی‌الساقین هر کدام ۴۰ درجه باشند، زاویه رأس چقدر است؟</p>
+<button onclick="toggle('p2')">نمایش پاسخ</button>
+<div class="answer" id="p2">۱۸۰ - ۴۰ - ۴۰ = ۱۰۰ درجه</div>
+</div>
+<div class="card">
+<p><b>سؤال ۳:</b> در مثلث قائم‌الزاویه، دو ضلع قائم ۳ و ۴ هستند. وتر را پیدا کنید.</p>
+<button onclick="toggle('p3')">نمایش پاسخ</button>
+<div class="answer" id="p3">وتر² = ۳² + ۴² = ۲۵، پس وتر برابر ۵ است.</div>
+</div>
+<div class="card">
+<p><b>سؤال ۴:</b> اگر دو مثلث به حالت سه ضلع هم‌نهشت باشند، ضلع‌های متناظر آن‌ها چه وضعیتی دارند؟</p>
+<button onclick="toggle('p4')">نمایش پاسخ</button>
+<div class="answer" id="p4">ضلع‌های متناظر برابرند و زاویه‌های متناظر نیز برابرند.</div>
+</div>
+</section>
+
+<section id="exam">
+<h2>آزمون هوشمند هندسه</h2>
+<p>به سؤال‌ها پاسخ بده و در پایان نمره خود را ببین.</p>
+<div id="questions"></div>
+<button onclick="grade()">تصحیح آزمون</button>
+<button onclick="startExam()">شروع دوباره</button>
+<div id="result"></div>
+</section>
+
+</main>
+
+<footer>
+ساخته شده با عشق به ریاضی توسط نسترن ❤️
+<br><small>آکادمی آموزشی هندسه نهم | نسخه ۱</small>
+</footer>
+
+<script>
+function show(id){
+ document.querySelectorAll('main section').forEach(s=>s.classList.remove('active'));
+ document.getElementById(id).classList.add('active');
+ window.scrollTo(0,0);
+}
+function toggle(id){
+ let x=document.getElementById(id);
+ x.style.display=x.style.display==='block'?'none':'block';
+}
+function triangle(){
+ let b=Number(document.getElementById('angleB').value);
+ let c=Number(document.getElementById('angleC').value);
+ let out=document.getElementById('triangleResult');
+ if(!Number.isFinite(b)||!Number.isFinite(c)||b<=0||c<=0||b+c>=180){
+  document.getElementById('angleA').innerText='زاویه‌ها معتبر نیستند';
+  out.innerText='دو زاویه باید مثبت باشند و مجموعشان کمتر از ۱۸۰ باشد.';
+  return;
+ }
+ let a=180-b-c;
+ document.getElementById('angleA').innerText='زاویه A: '+a+' درجه';
+ let type=(a===b&&b===c)?'متساوی‌الاضلاع':(a===b||b===c||a===c)?'متساوی‌الساقین':'مختلف‌الاضلاع';
+ out.innerText='نوع مثلث: '+type+' | مجموع زاویه‌ها: ۱۸۰ درجه';
+ let rad=x=>x*Math.PI/180;
+ let B=rad(b),C=rad(c);
+ let base=250,scale=145/Math.sin(rad(a));
+ let bx=35,by=180,cx=285,cy=180;
+ let ax=bx+scale*Math.cos(C), ay=by-scale*Math.sin(C);
+ document.getElementById('triShape').setAttribute('points',`${ax},${ay} ${bx},${by} ${cx},${cy}`);
+}
+const qs=[
+ {q:'مجموع زاویه‌های داخلی مثلث چند درجه است؟',o:['۹۰','۱۸۰','۲۷۰'],a:1},
+ {q:'در مثلث متساوی‌الاضلاع هر زاویه چند درجه است؟',o:['۴۵','۶۰','۹۰'],a:1},
+ {q:'کدام حالت برای هم‌نهشتی دو مثلث معتبر است؟',o:['سه ضلع برابر','فقط یک زاویه برابر','فقط یک ضلع برابر'],a:0},
+ {q:'وتر در مثلث قائم‌الزاویه کدام ضلع است؟',o:['ضلع مجاور','ضلع مقابل زاویه ۹۰ درجه','هر ضلع دلخواه'],a:1},
+ {q:'مجموع دو زاویه داخلی غیرمجاور برابر کدام زاویه است؟',o:['زاویه خارجی','زاویه قائمه','زاویه نیم‌صفحه'],a:0},
+ {q:'اگر دو ضلع مثلث متساوی‌الساقین برابر باشند، زاویه‌های مقابل آن‌ها چه وضعیتی دارند؟',o:['برابرند','مکمل‌اند','متفاوت‌اند'],a:0},
+ {q:'میانه مثلث به کدام نقطه ضلع مقابل می‌رسد؟',o:['ابتدای ضلع','وسط ضلع','هر نقطه دلخواه'],a:1},
+ {q:'مجموع زاویه‌های روی یک خط راست چند درجه است؟',o:['۹۰','۱۸۰','۳۶۰'],a:1},
+ {q:'اگر ضلع‌های متناظر دو مثلث متناسب باشند و زاویه‌های متناظر برابر باشند، دو مثلث چه هستند؟',o:['متشابه','همیشه قائم','همیشه متساوی‌الاضلاع'],a:0},
+ {q:'مربع وتر برابر مجموع مربع کدام ضلع‌هاست؟',o:['دو ضلع قائم','دو زاویه','دو میانه'],a:0}
+];
+function startExam(){
+ let html='';
+ qs.forEach((q,i)=>{
+ html+=`<div class="card"><b>${i+1}. ${q.q}</b>`;
+ q.o.forEach((op,j)=>{
+ html+=`<label style="display:block"><input type="radio" name="q${i}" value="${j}" style="width:auto"> ${op}</label>`;
+ });
+ html+='</div>';
+ });
+ document.getElementById('questions').innerHTML=html;
+ document.getElementById('result').innerHTML='';
+}
+function grade(){
+ let score=0,answered=0;
+ qs.forEach((q,i)=>{
+ let selected=document.querySelector(`input[name="q${i}"]:checked`);
+ if(selected){answered++;if(Number(selected.value)===q.a)score++;}
+ });
+ if(answered<qs.length){
+ document.getElementById('result').innerText='لطفاً به همه سؤال‌ها پاسخ بده. پاسخ داده‌شده: '+answered+' از '+qs.length;
+ return;
+ }
+ let mark=score*2;
+ document.getElementById('result').innerHTML=`<div class="card"><h3>نتیجه آزمون</h3><p>پاسخ درست: ${score} از ۱۰</p><p>نمره: ${mark} از ۲۰</p></div>`;
+ localStorage.setItem('geometryScore',mark);
+}
+let saved=localStorage.getItem('geometryScore');
+if(saved!==null)document.getElementById('lastScore').innerText='آخرین نمره: '+saved+' از ۲۰';
+startExam();
+triangle();
+</script>
+</body>
+</html>
